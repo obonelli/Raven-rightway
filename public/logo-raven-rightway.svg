@@ -1,0 +1,8 @@
+<svg width="120" height="40" viewBox="0 0 500 120" xmlns="http://www.w3.org/2000/svg">
+  <g fill="#0B2346">
+    <path d="M40 10h20v100H40zM0 50h100v20H0z"></path>
+  </g>
+  <text x="130" y="75" font-family="Inter, sans-serif" font-size="42" fill="#0B2346" font-weight="600">
+    Raven Rightway
+  </text>
+</svg>
